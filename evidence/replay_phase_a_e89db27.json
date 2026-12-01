@@ -1,0 +1,283 @@
+{
+ "rows": [
+  {
+   "scenario_id": "A-01",
+   "repo": "k11-user-service",
+   "pr": 37,
+   "ground_truth": "BREAKING",
+   "b1": "BREAKING",
+   "b2": "BREAKING",
+   "committed_b1": "BREAKING",
+   "committed_b2": "BREAKING",
+   "committed_b3": "BREAKING",
+   "breaking_changes": [
+    "Endpoint GET /api/v2/users/{id} was removed"
+   ],
+   "b2_consumers": [
+    "k11-notification-svc",
+    "k11-order-service",
+    "k11-payment-service"
+   ],
+   "ms": 448
+  },
+  {
+   "scenario_id": "A-02",
+   "repo": "k11-user-service",
+   "pr": 38,
+   "ground_truth": "BREAKING",
+   "b1": "BREAKING",
+   "b2": "BREAKING",
+   "committed_b1": "BREAKING",
+   "committed_b2": "BREAKING",
+   "committed_b3": "UNCERTAIN",
+   "breaking_changes": [
+    "Field 'phone' became required in POST /api/v2/users"
+   ],
+   "b2_consumers": [
+    "k11-notification-svc",
+    "k11-order-service",
+    "k11-payment-service"
+   ],
+   "ms": 418
+  },
+  {
+   "scenario_id": "A-03",
+   "repo": "k11-user-service",
+   "pr": 39,
+   "ground_truth": "BREAKING",
+   "b1": "BREAKING",
+   "b2": "BREAKING",
+   "committed_b1": "BREAKING",
+   "committed_b2": "BREAKING",
+   "committed_b3": "BREAKING",
+   "breaking_changes": [
+    "Response field 'id' removed from GET /api/v2/users/{id}",
+    "Response field 'id' removed from POST /api/v2/users"
+   ],
+   "b2_consumers": [
+    "k11-notification-svc",
+    "k11-order-service",
+    "k11-payment-service"
+   ],
+   "ms": 407
+  },
+  {
+   "scenario_id": "A-04",
+   "repo": "k11-user-service",
+   "pr": 40,
+   "ground_truth": "BREAKING",
+   "b1": "BREAKING",
+   "b2": "BREAKING",
+   "committed_b1": "BREAKING",
+   "committed_b2": "BREAKING",
+   "committed_b3": "BREAKING",
+   "breaking_changes": [
+    "Success response code 200 removed from GET /api/v2/users/{id}"
+   ],
+   "b2_consumers": [
+    "k11-notification-svc",
+    "k11-order-service",
+    "k11-payment-service"
+   ],
+   "ms": 400
+  },
+  {
+   "scenario_id": "A-05",
+   "repo": "k11-user-service",
+   "pr": 41,
+   "ground_truth": "BREAKING",
+   "b1": "BREAKING",
+   "b2": "BREAKING",
+   "committed_b1": "BREAKING",
+   "committed_b2": "BREAKING",
+   "committed_b3": "BREAKING",
+   "breaking_changes": [
+    "Response field 'email' is no longer guaranteed (required \u2192 optional) in GET /api/v2/users/{id}",
+    "Response field 'email' is no longer guaranteed (required \u2192 optional) in POST /api/v2/users"
+   ],
+   "b2_consumers": [
+    "k11-notification-svc",
+    "k11-order-service",
+    "k11-payment-service"
+   ],
+   "ms": 422
+  },
+  {
+   "scenario_id": "A-06",
+   "repo": "k11-order-service",
+   "pr": 15,
+   "ground_truth": "BREAKING",
+   "b1": "BREAKING",
+   "b2": "BREAKING",
+   "committed_b1": "BREAKING",
+   "committed_b2": "BREAKING",
+   "committed_b3": "BREAKING",
+   "breaking_changes": [
+    "Endpoint GET /api/v1/orders/{id} was removed"
+   ],
+   "b2_consumers": [
+    "k11-notification-svc",
+    "k11-payment-service"
+   ],
+   "ms": 373
+  },
+  {
+   "scenario_id": "A-07",
+   "repo": "k11-order-service",
+   "pr": 16,
+   "ground_truth": "BREAKING",
+   "b1": "BREAKING",
+   "b2": "BREAKING",
+   "committed_b1": "BREAKING",
+   "committed_b2": "BREAKING",
+   "committed_b3": "BREAKING",
+   "breaking_changes": [
+    "Field 'currency' became required in POST /api/v1/orders"
+   ],
+   "b2_consumers": [
+    "k11-notification-svc",
+    "k11-payment-service"
+   ],
+   "ms": 333
+  },
+  {
+   "scenario_id": "A-08",
+   "repo": "k11-user-service",
+   "pr": 42,
+   "ground_truth": "COMPATIBLE",
+   "b1": "COMPATIBLE",
+   "b2": "COMPATIBLE",
+   "committed_b1": "COMPATIBLE",
+   "committed_b2": "COMPATIBLE",
+   "committed_b3": "COMPATIBLE",
+   "breaking_changes": [],
+   "b2_consumers": [],
+   "ms": 410
+  },
+  {
+   "scenario_id": "A-09",
+   "repo": "k11-user-service",
+   "pr": 43,
+   "ground_truth": "COMPATIBLE",
+   "b1": "COMPATIBLE",
+   "b2": "COMPATIBLE",
+   "committed_b1": "COMPATIBLE",
+   "committed_b2": "COMPATIBLE",
+   "committed_b3": "COMPATIBLE",
+   "breaking_changes": [],
+   "b2_consumers": [],
+   "ms": 300
+  },
+  {
+   "scenario_id": "A-10",
+   "repo": "k11-order-service",
+   "pr": 17,
+   "ground_truth": "COMPATIBLE",
+   "b1": "COMPATIBLE",
+   "b2": "COMPATIBLE",
+   "committed_b1": "COMPATIBLE",
+   "committed_b2": "COMPATIBLE",
+   "committed_b3": "COMPATIBLE",
+   "breaking_changes": [],
+   "b2_consumers": [],
+   "ms": 415
+  },
+  {
+   "scenario_id": "A-11",
+   "repo": "k11-payment-service",
+   "pr": 10,
+   "ground_truth": "COMPATIBLE",
+   "b1": "COMPATIBLE",
+   "b2": "COMPATIBLE",
+   "committed_b1": "COMPATIBLE",
+   "committed_b2": "COMPATIBLE",
+   "committed_b3": "COMPATIBLE",
+   "breaking_changes": [],
+   "b2_consumers": [],
+   "ms": 357
+  },
+  {
+   "scenario_id": "A-12",
+   "repo": "k11-user-service",
+   "pr": 44,
+   "ground_truth": "COMPATIBLE",
+   "b1": "COMPATIBLE",
+   "b2": "COMPATIBLE",
+   "committed_b1": "COMPATIBLE",
+   "committed_b2": "COMPATIBLE",
+   "committed_b3": "COMPATIBLE",
+   "breaking_changes": [],
+   "b2_consumers": [],
+   "ms": 367
+  },
+  {
+   "scenario_id": "A-13",
+   "repo": "k11-notification-svc",
+   "pr": 9,
+   "ground_truth": "COMPATIBLE",
+   "b1": "BREAKING",
+   "b2": "COMPATIBLE",
+   "committed_b1": "BREAKING",
+   "committed_b2": "COMPATIBLE",
+   "committed_b3": "COMPATIBLE",
+   "breaking_changes": [
+    "Endpoint GET /api/v1/notifications/{id} was removed"
+   ],
+   "b2_consumers": [],
+   "ms": 370
+  },
+  {
+   "scenario_id": "A-14",
+   "repo": "k11-user-service",
+   "pr": 45,
+   "ground_truth": "BREAKING",
+   "b1": "BREAKING",
+   "b2": "BREAKING",
+   "committed_b1": "BREAKING",
+   "committed_b2": "BREAKING",
+   "committed_b3": "BREAKING",
+   "breaking_changes": [
+    "Endpoint GET /api/v2/users/{id}/contact was removed"
+   ],
+   "b2_consumers": [
+    "k11-notification-svc",
+    "k11-order-service",
+    "k11-payment-service"
+   ],
+   "ms": 337
+  },
+  {
+   "scenario_id": "A-15",
+   "repo": "k11-user-service",
+   "pr": 46,
+   "ground_truth": "BREAKING",
+   "b1": "BREAKING",
+   "b2": "BREAKING",
+   "committed_b1": "BREAKING",
+   "committed_b2": "BREAKING",
+   "committed_b3": "BREAKING",
+   "breaking_changes": [
+    "Endpoint GET /api/v2/users/{id} was removed",
+    "Endpoint GET /api/v2/users/{id}/contact was removed"
+   ],
+   "b2_consumers": [
+    "k11-notification-svc",
+    "k11-order-service",
+    "k11-payment-service"
+   ],
+   "ms": 373
+  }
+ ],
+ "b1": {
+  "TP": 9,
+  "FP": 1,
+  "TN": 5,
+  "FN": 0
+ },
+ "b2": {
+  "TP": 9,
+  "FP": 0,
+  "TN": 6,
+  "FN": 0
+ }
+}
